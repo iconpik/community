@@ -1,0 +1,20 @@
+name: Trademark request / 商标请求
+description: Request removal, correction or updated brand guidelines.
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Do not share credentials, personal information or confidential documents. / 内容公开，请勿提交密钥、个人信息或保密文件。"
+  - type: input
+    id: reference
+    attributes:
+      label: Page, package or official reference / 页面、软件包或官方参考
+      description: Include the affected URL, package version, or official brand guidelines.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / 详细说明
+      description: Describe the problem or request, expected outcome and relevant public evidence.
+    validations:
+      required: true
